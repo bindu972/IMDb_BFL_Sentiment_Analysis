@@ -4,5 +4,6 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .env
-outputs/
-checkpoints/
+data/
+models/
+results/
